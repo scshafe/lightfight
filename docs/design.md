@@ -286,7 +286,7 @@ the range lost in sunlight; bench B6c measures it.
 | Blaster optics: 40 mm, f about 50 mm PMMA lens, printed blackened tube and baffles, 100 uF supply capacitor | 1 | 4 |
 | Second coin vibration motor (headband) + MOSFET + diode | 1 | 1.5 |
 | Fuse or PTC per pack, wiring, connectors | — | 3 |
-| Enclosures (3D printed), vest and headband webbing | — | 8 |
+| Enclosures ([Plus5 print plan](hardware.md#printing-the-prototype-on-the-qidi-plus5)), vest and headband webbing | — | 8 |
 | **Total** | | **about 64** (range 56–72; the sixth receiver and its visors add about $1.2) |
 
 Prototype: 2 players about $130–165 including spares; tools (soldering,
