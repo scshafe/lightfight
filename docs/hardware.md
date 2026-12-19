@@ -278,6 +278,30 @@ tube would:
     the headband receivers about 13 mm deeper, so keep them off the brow.
   Keep the harness lead short and routed down, away from the lens.
 
+## Printing the prototype on the QIDI Plus5
+
+Use the [Plus5](https://qidi3d.com/pages/qidi-plus5-techspecs) 0.4 mm
+profile in QIDI Studio. Import geometry in mm at 100%. The nominal volume
+is 320 × 320 × 300 mm; leave the cutter installed and keep the lower-left
+9 × 13 mm clear, including skirts, brims and supports.
+
+1. Render `hardware/visor.scad` and slice **one** visor in opaque black
+   PETG using the settings above. Inspect the preview for a continuous
+   1.2 mm roof, an open receiver pocket and clear tie slots. Check for
+   overhangs and support scars around the lens before accepting the fit.
+2. Seat one real receiver and run [bench check B6c](bench.md#b6c---the-visor-with-and-without-midday-sun).
+   Require zero hits through the roof in 30 trials before printing the
+   remaining visors. Repeat with any change to filament, finish or roof
+   settings. Keep the oblique hit test as a separate check.
+3. For the printed tube, baffles, cap and enclosures, check a short
+   mating section against the actual hardware before running full parts.
+   Check the lens seat, cable clearance, battery retention and access.
+   Keep the optics and electronics bench checks in the build sequence.
+
+Record the source revision, nozzle, filament, slicer version, orientation
+and results so a replacement matches the tested part. These are planned
+prints, not measured results.
+
 ## Prototype shopping list (2 players, with spares)
 
 | Item | Qty |
